@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 # <font color="#4974a5">Publications</font>
-- **"Chasing Cookies to the Source: In-browser Data Flow Backtracking for Cookie Compliance Triage".** <br>
+- **"Chasing Cookies to the Source: In-browser Data Flow Backtracking for Cookie Compliance Triage".** [[PDF](https://zhangmx1997.github.io/papers/ndss27_cookietrace.pdf)] <br>
 Yi Yang, <ins>Mingxue Zhang</ins>✉️, Yuxiang Ma, Cong Zhang, Penghui Li, Changhua Luo, Weina Niu, Kui Ren. <br>
 To appear in Proceedings of the 2027 Network and Distributed System Security Symposium (NDSS), March 2027.
 
