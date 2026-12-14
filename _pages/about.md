@@ -40,7 +40,7 @@ I am looking for **mentally healthy**, **self-motivated**, and **smart** Ph.D. a
 **Conference Program Committee Member**
 - The Network and Distributed System Security Symposium (_NDSS 2025_)
 - IEEE/ACM International Conference on Software Engineering (_ICSE 2025_)
-- International Symposium on Software Testing and Analysis (_ISSTA 2024_)
+- International Symposium on Software Testing and Analysis (_ISSTA 2024, 2027_)
 - SecWeb Workshop 2024
 - ACM SIGSOFT Symposium on the Foundation of Software Engineering/ European Software Engineering Conference (_ESEC/FSE 2023_)
 
