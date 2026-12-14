@@ -5,15 +5,28 @@ permalink: /publications/
 author_profile: true
 ---
 # <font color="#4974a5">Publications</font>
+- **"Chasing Cookies to the Source: In-browser Data Flow Backtracking for Cookie Compliance Triage".** [[PDF](https://zhangmx1997.github.io/papers/ndss27_cookietrace.pdf)] <br>
+Yi Yang, <ins>Mingxue Zhang</ins>✉️, Yuxiang Ma, Cong Zhang, Penghui Li, Changhua Luo, Weina Niu, Kui Ren. <br>
+To appear in Proceedings of the 2027 Network and Distributed System Security Symposium (NDSS), March 2027.
 
-<font color="#4974a5"> "(*)" Denotes the Corresponding Author.</font>
+- **"When Extensions Lie: Large-scale Study of Privacy Policy  Compliance in Browser Extensions".**  [[PDF](https://zhangmx1997.github.io/papers/ase26_extension_compliance.pdf)] <br>
+Zilun Wang, Zeyang Zhuang, <ins>Mingxue Zhang</ins>, Wei Meng, Michael R. Lyu. <br>
+To appear in Proceedings of The 41st IEEE/ACM International Conference on Automated Software Engineering (ASE), October 2026. 
 
-- **"Fuzzing JavaScript Engines by Fusing JavaScript and WebAssembly".** <br>
+- **"Unveiling the Fragility of Binary Code Similarity Detection via Targeted Attacks with Model Explanations".** [[PDF](https://zhangmx1997.github.io/papers/fse26_bcsd_attack.pdf)] [[Code]()] <br>
+Mingjie Chen, Tiancheng Zhu, <ins>Mingxue Zhang</ins> ✉️, Yiling He, Minghao Lin, Penghui Li, Kui Ren. <br>
+In Proceedings of The 34th ACM International Conference on the Foundations of Software Engineering (FSE), research track, July 2026.
+
+- **"BPFDex: Enabling Robust Android Apps Unpacking via Android Kernel".** [[PDF](https://zhangmx1997.github.io/papers/tifs25_BPFDex_apps_unpacking.pdf)] <br>
+Mingyang Li, Weina Niu, Jiacheng Gong, Song Li, <ins>Mingxue Zhang</ins>, Anran Hou, Tianqing He, Xiaosong Zhang.<br>
+In IEEE Transactions on Information Forensics and Security (TIFS).
+
+- **"Fuzzing JavaScript Engines by Fusing JavaScript and WebAssembly".** [[PDF](https://zhangmx1997.github.io/papers/icse26_mad_eye.pdf)] <br>
 Jiayi Lin, Changhua Luo, <ins>Mingxue Zhang</ins>, Lanteng Lin, Penghui Li, Chenxiong Qian. <br>
-To appear in Proceedings of The 48th International Conference on Software Engineering (ICSE), April 2026. 
+In Proceedings of The 48th International Conference on Software Engineering (ICSE), April 2026. 
 
 - **"PFORTIFIER: Mitigating PHP Object Injection through Automatic Patch Generation".** [[PDF](https://zhangmx1997.github.io/papers/sp25_pfortifier.pdf)] [[Code](https://github.com/HACHp1/PFortifier)] <br>
-Bo Pang, Yiheng Zhang, Mingzhe Gao, Junzhe Zhang, Ligeng Chen, <ins>Mingxue Zhang*</ins>, Gang Liang.<br>
+Bo Pang, Yiheng Zhang, Mingzhe Gao, Junzhe Zhang, Ligeng Chen, <ins>Mingxue Zhang</ins> ✉️, Gang Liang.<br>
 In Proceedings of The 46th IEEE Symposium on Security and Privacy, May 2025.
 
 - **"Sensitive Behavioral Chain-focused Android Malware Detection Fused with AST Semantics".** [[PDF](https://zhangmx1997.github.io/papers/tifs24_android_malware.pdf)]<br>
@@ -25,14 +38,14 @@ Guangyuan Gao, Weina Niu, Jiacheng Gong, Dujuan Gu, Song Li, <ins>Mingxue Zhang<
 In IEEE Transactions on Information Forensics and Security (TIFS).
 
 - **"FuzzCache: Optimizing Web Application Fuzzing Through Software-Based Data Cache".** [[PDF](https://zhangmx1997.github.io/papers/ccs24_fuzzcache.pdf)] [[Code](https://github.com/secureweb/fuzzcache)] <br>
-Penghui Li, <ins>Mingxue Zhang*</ins>.<br>
+Penghui Li, <ins>Mingxue Zhang</ins> ✉️.<br>
 In Proceedings of The 31st ACM Conference on Computer and Communications Security (CCS), October 2024.<br>  🏆 <font color="#CC0000"> Distinguished Paper Award </font>
 
 - **"Holistic Concolic Execution for Dynamic Web Applications via Symbolic Interpreter Analysis".** [[PDF](https://zhangmx1997.github.io/papers/sp24_symphp.pdf)] [[Code](https://github.com/secureweb/symphp)]<br>
 Penghui Li, Wei Meng, <ins>Mingxue Zhang</ins>, Chenlin Wang, Changhua Luo.<br>
 In Proceedings of The 45th IEEE Symposium on Security and Privacy, May 2024. 
 
-- **"CSChecker: Revisiting GDPR and CCPA Compliance of Cookie  Banners on the Web".** [[PDF](https://zhangmx1997.github.io/papers/icse24_cschecker.pdf)] [[Code](https://doi.org/10.6084/m9.figshare.24943723)]<br>
+- **"CSChecker: Revisiting GDPR and CCPA Compliance of Cookie  Banners on the Web".** [[PDF](https://zhangmx1997.github.io/papers/icse24_cschecker.pdf)] [[Code+Data](https://doi.org/10.6084/m9.figshare.24943723)]<br>
 <ins>Mingxue Zhang</ins>, Wei Meng, You Zhou, Kui Ren.<br>
 In Proceedings of 46th International Conference on Software Engineering (ICSE) (research track), April 2024.
 
